@@ -1,10 +1,10 @@
 {
-  "build": 91,
-  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-91.apk",
-  "sha256": "a359153d9f0ddb630fc1c55bdab969e248995c9d0f922bd3b0a5961a5ed89819",
-  "notes": "• A better-looking update popup",
-  "whatsNew": 6,
+  "build": 92,
+  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-92.apk",
+  "sha256": "330e4c6ba5c2d05146ddfc2745b88b6318ecf03b34ad6b1524feddf1354509c9",
+  "notes": "• Productivity is next to Timesheet",
+  "whatsNew": 7,
   "new": [
-    "🎨|A better-looking update popup"
+    "✅|Productivity is next to Timesheet"
   ]
 }
