@@ -1,6 +1,6 @@
 {
-  "build": 82,
-  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-82.apk",
-  "sha256": "39b9134bcbf553466aa5d3c8893b9cfbc695616f534cdf7b087cf57e5536c30a",
-  "notes": "The app now looks for updates by itself."
+  "build": 83,
+  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-83.apk",
+  "sha256": "18b7de3ddd020da16c77f4bcd30e61417daef670428e06c9c0c5f4ba2648e1b9",
+  "notes": "Holidays on a weekday now count their 8 hours by themselves (New Year's on Friday), in the week total and the alarm plan. New alarm tone that reads your day out loud. Three things to finish tomorrow at 4:15, and a productivity circle."
 }
