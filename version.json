@@ -1,6 +1,6 @@
 {
-  "build": 79,
-  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-79.apk",
-  "sha256": "bba4727d5b91fdd9c193d088671c24902b484048f8ba398b09a79b60dd720fc6",
-  "notes": "Christmas Eve is its own paid day, and Christmas is one day."
+  "build": 81,
+  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-81.apk",
+  "sha256": "6986024aaf494b3fa266c7566f64882dfe4ff897cc8fc19159d2898dca3eaf95",
+  "notes": "New smart alarm: it plans tomorrow's start and goal so you reach your hours. Turn it on in Settings."
 }
