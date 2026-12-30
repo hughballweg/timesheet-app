@@ -1,6 +1,7 @@
 {
-  "build": 84,
-  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-84.apk",
-  "sha256": "bb3e850e7f4710f01d99218b9f7ce59f03b8b08b372bef7d5605771b5dab6793",
-  "notes": "A new productivity quote each work day (1,500 of them, silent, at a random time). Turn it off in Settings → Productivity. Also in the last update: weekday holidays count their 8 hours, an alarm that reads your day out loud, three things to finish, and the productivity circle."
+  "build": 85,
+  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-85.apk",
+  "sha256": "09331b73fb7c716dcbc48d86b045a2649bbc039f6dbda21a8af021beb3a683b5",
+  "notes": "• Updates pop up now\n• See what's new",
+  "whatsNew": 2
 }
