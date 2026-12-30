@@ -1,7 +1,7 @@
 {
-  "build": 88,
-  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-88.apk",
-  "sha256": "43f187d4b3e281a87978b573f480cd92e98a6ff393eebdde3288205001063a64",
-  "notes": "• A Productivity tab\n• Bigger text on the timesheet\n• The talking alarm has a lot more to say\n• Bible verses about work",
-  "whatsNew": 4
+  "build": 90,
+  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-90.apk",
+  "sha256": "f837457a11b629fa2189a4b01f54a4abb6630dc8268958e57bfbb92fedef2687",
+  "notes": "• Smaller tabs at the bottom",
+  "whatsNew": 5
 }
