@@ -2,7 +2,7 @@
 
 The Timesheet app for Android. This repo holds only the installable app.
 
-**[Download Timesheet (build 81)](https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-81.apk)**
+**[Download Timesheet (build 82)](https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-82.apk)**
 
 1. Open the link on your Android phone and download the file.
 2. Open the downloaded file. If Android asks, allow installs from your browser.
