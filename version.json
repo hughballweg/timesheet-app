@@ -1,10 +1,14 @@
 {
-  "build": 92,
-  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-92.apk",
-  "sha256": "330e4c6ba5c2d05146ddfc2745b88b6318ecf03b34ad6b1524feddf1354509c9",
-  "notes": "• Productivity is next to Timesheet",
-  "whatsNew": 7,
+  "build": 93,
+  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-93.apk",
+  "sha256": "bfa1bcdf3840b8a4f16e76d9bd2ab56c029d4e75e6906d21bd77e80ecb4951cc",
+  "notes": "• Backs itself up every week\n• A second look before you send\n• Due dates on bids\n• The alarm reads your first task\n• Report a problem",
+  "whatsNew": 8,
   "new": [
-    "✅|Productivity is next to Timesheet"
+    "💾|Backs itself up every week",
+    "🔎|A second look before you send",
+    "📅|Due dates on bids",
+    "🗣|The alarm reads your first task",
+    "🛠|Report a problem"
   ]
 }
