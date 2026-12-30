@@ -1,7 +1,7 @@
 {
-  "build": 85,
-  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-85.apk",
-  "sha256": "09331b73fb7c716dcbc48d86b045a2649bbc039f6dbda21a8af021beb3a683b5",
-  "notes": "• Updates pop up now\n• See what's new",
-  "whatsNew": 2
+  "build": 86,
+  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-86.apk",
+  "sha256": "f976e5b6fc8b55b900773fa7ddd23129ef5a6c8928f65abd575807d2fa43fc64",
+  "notes": "• Friday holidays go on Thursday\n• Turning on phone tracking",
+  "whatsNew": 3
 }
