@@ -1,6 +1,6 @@
 {
-  "build": 83,
-  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-83.apk",
-  "sha256": "18b7de3ddd020da16c77f4bcd30e61417daef670428e06c9c0c5f4ba2648e1b9",
-  "notes": "Holidays on a weekday now count their 8 hours by themselves (New Year's on Friday), in the week total and the alarm plan. New alarm tone that reads your day out loud. Three things to finish tomorrow at 4:15, and a productivity circle."
+  "build": 84,
+  "url": "https://github.com/hughballweg/timesheet-app/raw/main/Timesheet-84.apk",
+  "sha256": "bb3e850e7f4710f01d99218b9f7ce59f03b8b08b372bef7d5605771b5dab6793",
+  "notes": "A new productivity quote each work day (1,500 of them, silent, at a random time). Turn it off in Settings → Productivity. Also in the last update: weekday holidays count their 8 hours, an alarm that reads your day out loud, three things to finish, and the productivity circle."
 }
